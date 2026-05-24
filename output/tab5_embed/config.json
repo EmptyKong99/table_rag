@@ -1,0 +1,20 @@
+{
+    "model_name": "deepseek-chat",
+    "agent_type": "TableRAG",
+    "retrieve_mode": "embed",
+    "embed_model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "log_dir": "output/tab5_embed",
+    "db_dir": "db/bird_minidev_single_full",
+    "top_k": 5,
+    "sr": 0,
+    "max_encode_cell": 1000,
+    "stop_at": -1,
+    "resume_from": 0,
+    "load_exist": false,
+    "n_worker": 1,
+    "verbose": false,
+    "task": "bird",
+    "config_path": "output/tab5_embed/config.json",
+    "dataset_path": "data/bird/minidev_single_full.jsonl",
+    "sc": 3
+}

@@ -1,0 +1,4 @@
+data/Table-Fact-Checking/
+data/*.zip
+output/*.jsonl
+__pycache__/

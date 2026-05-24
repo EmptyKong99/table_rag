@@ -1,0 +1,5 @@
+data/BIRD/
+data/*.zip
+data/*.tar.gz
+output/*.jsonl
+__pycache__/

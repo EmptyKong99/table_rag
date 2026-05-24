@@ -1,0 +1,16 @@
+{
+    "n_iter": 3.482,
+    "init_prompt_token_count": 738.712,
+    "total_token_count": 3668.696,
+    "accuracy": 0.552,
+    "model_name": "deepseek-chat",
+    "retrieve_mode": "embed",
+    "embed_model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "task": "wtq",
+    "agent_type": "TableRAG",
+    "top_k": 5,
+    "max_encode_cell": 1000,
+    "sr": 0,
+    "sc": 1,
+    "data": "test"
+}
